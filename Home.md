@@ -1,0 +1,1 @@
+# See https://github.com/probonopd/AppImageKit/wiki
