@@ -1,1 +1,1 @@
-# See https://github.com/probonopd/AppImageKit/wiki
+# See https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages#libstdcso6
